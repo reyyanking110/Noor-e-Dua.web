@@ -1,0 +1,6 @@
+{
+  "name": "Noor-e-Dua",
+  "description": "Your Complete Islamic Spiritual & Knowledge Companion — Holy Quran, Shia Duas, Ziyarat, Islamic Books, Ahlul Bayt (AS), Fiqh, Amaal, Hijri Calendar, and Offline Audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
