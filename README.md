@@ -1,6 +1,3 @@
-
-# ☪ NOOR-E-DUA
-
 <p align="center">
   <img src="assets/noor-e-dua-logo.png" alt="Noor-e-Dua Logo" width="120"/>
 </p>
