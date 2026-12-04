@@ -1,46 +1,89 @@
-<p align="center">
-  <strong>Your Complete Islamic Spiritual & Knowledge Companion</strong>
-  <br />
-  A dedicated space for Quran, Duas, Ziyarat, Islamic knowledge and spiritual reflection.
-</p>
+# ☪ NOOR-E-DUA
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Language-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
-  <img src="https://img.shields.io/badge/Version-1.0-gold?style=flat-square" />
-  <img src="https://img.shields.io/badge/Min%20Android-7.0%2B-brightgreen?style=flat-square" />
-</p>
+\<p align="center">
+&#x20; \<img src="assets/noor-e-dua-logo.png" alt="Noor-e-Dua Logo" width="130"/>
+\</p>
 
-<p align="center">
-  <a href="https://github.com/reyyanking110/Noor-e-Dua.web">Repository</a>
-  •
-  <a href="https://github.com/reyyanking110/Noor-e-Dua.web/issues">Report an Issue</a>
-  •
-  <a href="https://github.com/reyyanking110/Noor-e-Dua.web/releases">Download</a>
-</p>
+\<h1 align="center">NOOR-E-DUA\</h1>
 
-✨ About Noor-e-Dua
-Noor-e-Dua is a native Android Islamic application designed to bring essential spiritual resources and Islamic knowledge together in one place.
+\<h3 align="center">A Complete Islamic Digital Companion\</h3>
 
-From reading the Holy Quran and exploring authentic supplications to discovering Ziyarat, studying the teachings of Ahlul Bayt (AS), and accessing Islamic literature, Noor-e-Dua provides an integrated spiritual experience.
+\<p align="center">
+&#x20; \<em>Read. Reflect. Remember.\</em>
+\</p>
 
-Built using modern Android technologies, the application combines an intuitive interface, multilingual support, local data persistence and background audio playback.
-Our Vision
-To make Islamic knowledge, spiritual literature and daily supplications more accessible through a thoughtfully designed digital experience.
+\<p align="center">
+&#x20; A thoughtfully designed Android application bringing Quran, Duas, Ziyarat, Islamic literature and spiritual knowledge into one unified experience.
+\</p>
 
-🌙 Core Features
-📖 1. Holy Quran
-- Complete index of 114 Surahs and 30 Paras/Juz.
-- Makki and Madani classification.
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/PLATFORM-ANDROID-101A16?style=for-the-badge&logo=android&logoColor=3DDC84](https://img.shields.io/badge/PLATFORM-ANDROID-101A16?style=for-the-badge\&logo=android\&logoColor=3DDC84)"/>
+&#x20; \<img src="[https://img.shields.io/badge/KOTLIN-POWERED-101A16?style=for-the-badge&logo=kotlin&logoColor=7F52FF](https://img.shields.io/badge/KOTLIN-POWERED-101A16?style=for-the-badge\&logo=kotlin\&logoColor=7F52FF)"/>
+&#x20; \<img src="[https://img.shields.io/badge/JETPACK-COMPOSE-101A16?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4](https://img.shields.io/badge/JETPACK-COMPOSE-101A16?style=for-the-badge\&logo=jetpackcompose\&logoColor=4285F4)"/>
+&#x20; \<img src="[https://img.shields.io/badge/VERSION-1.0-C5A45B?style=for-the-badge](https://img.shields.io/badge/VERSION-1.0-C5A45B?style=for-the-badge)"/>
+\</p>
+
+\<p align="center">
+&#x20; \<a href="#overview">Overview\</a> •
+&#x20; \<a href="#features">Features\</a> •
+&#x20; \<a href="#technology">Technology\</a> •
+&#x20; \<a href="#architecture">Architecture\</a> •
+&#x20; \<a href="#installation">Installation\</a> •
+&#x20; \<a href="#developer-guide">Developer Guide\</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<img src="assets/noor-e-dua-3d.gif" width="88%" alt="Noor-e-Dua Animated 3D Showcase"/>
+\</p>
+
+\<p align="center">
+&#x20; \<sub>A digital space for knowledge, remembrance and devotion.\</sub>
+\</p>
+
+---
+
+\<a id="overview">\</a>
+
+## ◈ 01 — Overview
+
+**Noor-e-Dua** is an Android application developed to provide a comprehensive and organised Islamic digital experience.
+
+It brings together essential religious resources, including Quranic text, translations, supplications, Ziyarat, Islamic books, daily devotional activities, Hijri calendar information and educational material.
+
+The application combines a modern Android interface with locally available content and dedicated audio playback functionality.
+
+### Product Philosophy
+
+- **Accessibility:** Organised access to Islamic resources.
+- **Continuity:** Reading progress, bookmarks and playback history.
+- **Availability:** Locally bundled content and offline capabilities.
+- **Organisation:** Structured navigation across multiple content categories.
+- **Usability:** Multilingual support and adjustable reading preferences.
+
+---
+
+\<a id="features">\</a>
+
+## ◈ 02 — Features & Capabilities
+
+### 01. Quranic Experience
+
+- Complete collection of 114 Surahs.
+- 30 Juz / Paras.
 - Arabic Quranic text.
 - Urdu, English and Roman Urdu translations.
-- Tafsir notes and Surah introductions.
-- Adjustable reading typography.
-- Quran bookmarks and reading progress.
-- Audio playback and offline audio downloads.
-🤲 2. Duas Library
-Explore an organized collection of Islamic supplications, including:
+- Tafsir notes.
+- Adjustable font sizes.
+- Bookmarks and reading progress.
+- Audio recitation.
+- Offline audio downloads.
+
+### 02. Dua Library
+
+A dedicated collection of supplications, including:
+
 - Dua Kumayl
 - Dua Tawassul
 - Dua Nudba
@@ -51,19 +94,21 @@ Explore an organized collection of Islamic supplications, including:
 - Dua Faraj
 - Dua Mujeer
 - Dua Mashlool
-Features include multilingual text, references, audio playback and offline downloads.
-🕌 3. Ziyarat Collection
-Access important Ziyarat, including:
+
+### 03. Ziyarat Collection
+
 - Ziyarat Ashura
 - Ziyarat Waritha
 - Ziyarat Arbaeen
 - Ziyarat Aal-e-Yaseen
 - Ziyarat Jamia Kabeera
 - Ziyarat Aminullah
-- Ziyarat of the 14 Masumeen (AS)
-Includes historical context and references.
-📚 4. Islamic Book Library
-Explore important Islamic literature:
+- Ziyarat of the Fourteen Masumeen (A.S.)
+
+### 04. Islamic Library
+
+Organised access to important Islamic literature:
+
 - Nahjul Balagha
 - Sahifa Sajjadiya
 - Mafatih ul Jinan
@@ -74,257 +119,361 @@ Explore important Islamic literature:
 - Al-Istibsar
 - Kitab al-Irshad
 - Kamil al-Ziyarat
-Includes chapter reading, search, bookmarks and offline caching options.
-🌹 5. Ahlul Bayt (AS)
-Dedicated information about the 14 Masumeen (AS), including:
-- Biographies
-- Birth and martyrdom dates
-- Historical backgrounds
-- Important events
-- Teachings and sayings
-- Birth and burial locations
-📜 6. Shia Islamic Knowledge
-Structured educational articles covering:
-- Usool-e-Deen
-- Furoo-e-Deen
-- Wilayat
+
+### 05. Islamic Knowledge
+
+Educational sections covering:
+
+- Usool-e-Deen and Furoo-e-Deen
+- Wilayat and Imamat
 - Taqleed and Marjaiyat
 - Ghadir Khumm
 - Hadith al-Thaqalayn
 - Karbala and Ashura
-- Islamic ethics
-- Islamic terminology
-⚖️ 7. Fiqh & Masail
-A dedicated Islamic jurisprudence section featuring:
-- Organized Islamic rulings.
-- 12 subject categories.
-- References to Ayatullah al-Uzma Sayyid Ali al-Husayni al-Sistani.
-- Official reference links to sistani.org.
-Important: The application does not present AI-generated fatwas as religious rulings.
-📿 8. Amaal & Tasbih
-Explore spiritual practices for different occasions:
-- Daily Amaal
-- Friday Amaal
-- Ramadan Amaal
-- Laylatul Qadr
-- Muharram
-- Eid
-Also includes an interactive Tasbih-e-Fatima Zahra (SA) counter:
-- 34 × Allahu Akbar
-- 33 × Alhamdulillah
-- 33 × SubhanAllah
-Progress is saved locally.
-🗓️ 9. Hijri Calendar
-- Interactive monthly Hijri calendar.
-- Gregorian date equivalents.
-- Wiladat and Shahadat occasions.
-- Islamic celebrations and important dates.
-- Moon-sighting adjustment.
-- Occasion reminder settings.
-🎧 10. Offline Audio Experience
-Powered by Android Media3 and ExoPlayer.
+- Islamic ethics and terminology
+
+### 06. Fiqh & Masail
+
+A dedicated educational section covering Islamic jurisprudence and commonly referenced religious rulings.
+
+References include the official website of Ayatollah Sayyid Ali al-Sistani:
+
+[https://www.sistani.org/](https://www.sistani.org/)
+
+*Noor-e-Dua is an informational application and does not replace qualified religious guidance.*
+
+### 07. Daily Amaal & Tasbih
+
+- Daily devotional activities.
+- Tasbih-e-Fatima Zahra (S.A.).
+- Organised remembrance activities.
+
+### 08. Hijri Calendar
+
+- Islamic date display.
+- Important Islamic occasions.
+- Moon-sighting date adjustment.
+- Occasion reminders.
+
+### 09. Audio Engine
+
 - Background audio playback.
+- Media notification controls.
 - Lock-screen controls.
-- Notification playback controls.
 - Playback speed adjustment.
-- Repeat modes.
-- Resume playback position.
-- Resumable audio downloads.
-- Offline listening for downloaded content.
-🌐 11. Multilingual Experience
-Available interface languages:
-- English
-- Urdu
-- Arabic
-- Roman Urdu
-Supports right-to-left layouts for Urdu and Arabic.
-🎨 12. Personalization
-- Light theme.
-- Dark theme.
-- System default theme.
-- Adjustable reading preferences.
-- Persistent user settings.
-- Personal creator profile.
+- Repeat functionality.
+- Playback progress and resume.
+- Download management.
+
+### 10. Personalisation
+
+- Personal profile.
 - Local profile photo selection.
+- Bookmarks and reading history.
+- Light, dark and system themes.
+- Multiple language options.
 
-🛠️ Technology Stack
-Noor-e-Dua is developed using modern Android development technologies.
-Technology	Purpose
-Kotlin	Primary programming language
-Jetpack Compose	Modern declarative UI
-Material 3	UI components and design
-MVVM	Application architecture
-Room Database	Local structured storage
-DataStore	Persistent preferences
-Hilt	Dependency injection
-Kotlin Coroutines	Asynchronous operations
-WorkManager	Background tasks
-Android Media3	Audio playback
-ExoPlayer	Media playback engine
-OkHttp	Network requests
-Kotlin Serialization	JSON processing
-Navigation Compose	Application navigation
-🏗️ Architecture
-The application follows a modular MVVM-oriented architecture.
-Noor-e-Dua/
+---
+
+\<a id="technology">\</a>
+
+## ◈ 03 — Technology Stack
+
+Built using modern Android development technologies.
+
+| Technology           | Implementation        |
+| -------------------- | --------------------- |
+| Kotlin               | Primary language      |
+| Jetpack Compose      | UI development        |
+| Material 3           | Design system         |
+| Navigation Compose   | Navigation            |
+| Room                 | Local database        |
+| DataStore            | Preferences           |
+| Hilt                 | Dependency injection  |
+| WorkManager          | Background processing |
+| Android Media3       | Audio playback        |
+| ExoPlayer            | Media engine          |
+| OkHttp               | Network operations    |
+| Kotlin Serialization | Data serialization    |
+
+### Development Principles
+
+- Separation of concerns.
+- Reusable UI components.
+- Local data persistence.
+- Offline-first content availability.
+- Dependency injection.
+- Background task management.
+
+---
+
+\<a id="architecture">\</a>
+
+## ◈ 04 — Project Architecture
+
+```text
+Noor-e-Dua.web/
 │
-└── NoorEdua-apk/
-    │
-    ├── app/
-    │   └── src/
-    │       ├── main/
-    │       │   ├── assets/
-    │       │   │   ├── quran_complete.json.gz
-    │       │   │   └── duas_ziyarat_complete.json.gz
-    │       │   │
-    │       │   ├── java/
-    │       │   │   └── com/example/
-    │       │   │       ├── audio/
-    │       │   │       ├── core/
-    │       │   │       ├── data/
-    │       │   │       ├── di/
-    │       │   │       └── ui/
-    │       │   │
-    │       │   └── AndroidManifest.xml
-    │       │
-    │       └── androidTest/
-    │
-    ├── gradle/
-    ├── app/build.gradle.kts
-    ├── build.gradle.kts
-    ├── settings.gradle.kts
-    ├── gradle.properties
-    └── README.md
-Data Management
-- Room manages structured application data.
-- DataStore maintains user preferences and persistent settings.
-- Bundled JSON datasets provide locally available religious content.
-- ContentImportManager supports importing additional JSON content packs.
+├── NoorEdua-apk/
+│   │
+│   ├── app/
+│   │   └── src/
+│   │       └── main/
+│   │           ├── java/
+│   │           │   └── ...
+│   │           │
+│   │           ├── assets/
+│   │           │   ├── quran_complete.json.gz
+│   │           │   └── duas_ziyarat_complete.json.gz
+│   │           │
+│   │           ├── AndroidManifest.xml
+│   │           └── ...
+│   │
+│   ├── gradle/
+│   │   └── libs.versions.toml
+│   │
+│   ├── build.gradle.kts
+│   ├── settings.gradle.kts
+│   └── README.md
+│
+├── assets/
+│   ├── noor-e-dua-logo.png
+│   ├── noor-e-dua-3d.gif
+│   └── screenshots/
+│       ├── home.png
+│       ├── quran.png
+│       └── dua.png
+│
+└── README.md
+```
 
-📱 Installation
-Android Requirements
-Requirement	Specification
-Operating System	Android
-Minimum Version	Android 7.0 (Nougat)
-Minimum SDK	API 24
-Target SDK	API 36
-Architecture	Native AndroidDownload APK
-Visit the official GitHub Releases page:
+*The root `assets/` directory is a suggested documentation asset structure.*
 
-Download Noor-e-Dua
+### Local Content Resources
 
-Once an APK release is published, you can download the installation package from there.
+| Resource                        | Description                         |
+| ------------------------------- | ----------------------------------- |
+| `quran_complete.json.gz`        | Compressed Quran content            |
+| `duas_ziyarat_complete.json.gz` | Compressed Duas and Ziyarat content |
 
-💻 Development Setup
-Want to explore or build the application yourself?
-1. Clone the repository
+Supported content-pack categories:
+
+```text
+quran
+duas
+ziyarat
+books
+```
+
+---
+
+## ◈ 05 — Application Specifications
+
+| Specification      | Value                          |
+| ------------------ | ------------------------------ |
+| Application        | Noor-e-Dua                     |
+| Package ID         | `com.aistudio.nooredua.rzkaqm` |
+| Version Name       | `1.0`                          |
+| Version Code       | `1`                            |
+| Minimum SDK        | 24                             |
+| Target SDK         | 36                             |
+| Compile SDK        | 36.1                           |
+| Java Compatibility | 11                             |
+| Primary Language   | Kotlin                         |
+
+### Supported Languages
+
+| Language   | Support   |
+| ---------- | --------- |
+| English    | Available |
+| Urdu       | RTL       |
+| Arabic     | RTL       |
+| Roman Urdu | Available |
+
+---
+
+## ◈ 06 — User Interface
+
+\<p align="center">   \<img src="assets/screenshots/home.png" width="30%" alt="Home Screen"/>   \<img src="assets/screenshots/quran.png" width="30%" alt="Quran Screen"/>   \<img src="assets/screenshots/dua.png" width="30%" alt="Dua Screen"/> \</p>
+
+\<p align="center">   \<sub>Home Dashboard \&nbsp; • \&nbsp; Quran Reader \&nbsp; • \&nbsp; Dua Library\</sub> \</p>
+
+---
+
+\<a id="installation">\</a>
+
+## ◈ 07 — Installation
+
+### Requirements
+
+- Android 7.0 or later.
+- Compatible Android device.
+- Available storage for application data and optional audio downloads.
+
+### Download Application
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/reyyanking110/Noor-e-Dua.web/releases](https://github.com/reyyanking110/Noor-e-Dua.web/releases)">
+&#x20;   \<img src="[https://img.shields.io/badge/DOWNLOAD-ANDROID%20APK-C5A45B?style=for-the-badge&logo=android&logoColor=101A16](https://img.shields.io/badge/DOWNLOAD-ANDROID%20APK-C5A45B?style=for-the-badge\&logo=android\&logoColor=101A16)"/>
+&#x20; \</a>
+\</p>
+
+**Repository:**
+[https://github.com/reyyanking110/Noor-e-Dua.web](https://github.com/reyyanking110/Noor-e-Dua.web)
+
+**Releases:**
+[https://github.com/reyyanking110/Noor-e-Dua.web/releases](https://github.com/reyyanking110/Noor-e-Dua.web/releases)
+
+*The Releases page will host the APK when a release artifact is published.*
+
+---
+
+\<a id="developer-guide">\</a>
+
+## ◈ 08 — Developer Guide
+
+### Prerequisites
+
+- Android Studio.
+- JDK compatible with the Gradle configuration.
+- Android SDK.
+- Git.
+
+### Clone Repository
+
+```bash
 git clone https://github.com/reyyanking110/Noor-e-Dua.web.git
-2. Open the Android project
-Open the following directory in Android Studio:
+```
+
+### Open Android Project
+
+Open this directory in Android Studio:
+
+```text
 Noor-e-Dua.web/NoorEdua-apk/
-3. Build the application
-On Linux or macOS:
-cd NoorEdua-apk
-chmod +x gradlew
-./gradlew assembleDebug
-On Windows:
-cd NoorEdua-apk
+```
+
+Allow Gradle synchronisation to complete.
+
+### Build Debug APK
+
+**Windows**
+
+```powershell
 .\gradlew.bat assembleDebug
-4. Locate the generated APK
-NoorEdua-apk/
-└── app/
-    └── build/
-        └── outputs/
-            └── apk/
-                └── debug/
-                    └── app-debug.apk
-5. Run Unit Tests
-./gradlew :app:testDebugUnitTest
-For Windows:
-.\gradlew.bat :app:testDebugUnitTest
-Note: Release builds require the appropriate signing configuration and keystore credentials.
+```
 
-📦 Offline Content Import
-Noor-e-Dua includes a JSON Content Pack Importer for additional structured religious content.
+**Linux / macOS**
 
-Supported pack types:
-{
-  "packType": "quran"
-}
-Supported content categories:
-- quran
-- duas
-- ziyarat
-- books
-Imported content must follow the application's corresponding data schema.
+```bash
+./gradlew assembleDebug
+```
 
-🔐 Content Integrity & Religious Accuracy
-Religious content requires careful handling and reliable references.
+### Generated APK
 
-Noor-e-Dua is designed around the following principles:
-- Avoid inventing Quranic verses, Hadith and supplications.
-- Preserve religious references wherever available.
-- Provide source links for referenced jurisprudential material.
-- Distinguish educational information from official religious rulings.
-- Do not represent AI-generated religious answers as verified scholarship.
-Users should independently consult qualified religious authorities for matters requiring a religious ruling.
+```text
+app/build/outputs/apk/debug/app-debug.apk
+```
 
-🚀 Project Information
-Property	Details
-Project Name	Noor-e-Dua
-Application Version	1.0
-Version Code	1
-Platform	Android
-Application ID	com.aistudio.nooredua.rzkaqm
-Primary Language	Kotlin
-UI Framework	Jetpack Compose
-Repository Owner	Reyyan Abbas
-Repository	Noor-e-Dua.web
-🤝 Contributions
-Contributions, suggestions and improvements are welcome.
+### Execute Tests
 
-If you discover a bug or have an idea for improving Noor-e-Dua:
-1. Open an issue in the repository.
-2. Clearly describe the problem or suggestion.
-3. Include relevant screenshots or logs when applicable.
-4. Submit a pull request for proposed code changes.
-Please ensure that religious content contributions include reliable references.
+**Windows**
 
-🐛 Issues & Support
-Found something that needs attention?
+```powershell
+.\gradlew.bat test
+```
 
-Open a GitHub Issue
+**Linux / macOS**
 
-Please include:
-- A clear description.
+```bash
+./gradlew test
+```
+
+*Build and test results should be verified in the local development environment.*
+
+---
+
+## ◈ 09 — Permissions & Privacy
+
+The application declares Android permissions associated with its functionality, including:
+
+- Internet access.
+- Network state.
+- Foreground media playback.
+- Notifications.
+- Wake lock.
+
+The profile photo selection functionality uses Android Photo Picker.
+
+Actual permission behaviour depends on the Android version and device configuration.
+
+---
+
+## ◈ 10 — Contribution Guidelines
+
+Contributions focused on improving functionality, accessibility, documentation, reliability and maintainability are welcome.
+
+### Contribution Workflow
+
+1. Fork the repository.
+2. Create a feature branch.
+3. Implement the proposed changes.
+4. Test the implementation.
+5. Submit a pull request with a clear description.
+
+For significant architectural or functional changes, open an issue before implementation.
+
+---
+
+## ◈ 11 — Issue Reporting
+
+Report bugs, technical problems and feature requests:
+
+[GitHub Issues](https://github.com/reyyanking110/Noor-e-Dua.web/issues)
+
+When submitting an issue, include:
+
+- Issue description.
+- Reproduction steps.
+- Expected behaviour.
+- Actual behaviour.
 - Android version.
-- Steps to reproduce the issue.
-- Screenshots or error logs when available.
+- Device information, where relevant.
 
-👨‍💻 Creator
-<p align="center">
-  <strong>Reyyan Abbas</strong>
-  <br />
-  Developer & Creator of Noor-e-Dua
-  <br /><br />
-  <a href="https://github.com/reyyanking110">
-    <img src="https://img.shields.io/badge/GitHub-reyyanking110-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
+---
 
-❤️ A Note of Gratitude
-Noor-e-Dua is built with the intention of making Islamic knowledge, supplications and spiritual resources more accessible.
+## ◈ 12 — Project Maintainer
 
-May this effort become a source of beneficial knowledge, reflection and remembrance.
+\<p align="center">
+&#x20; \<strong>REYYAN ABBAS\</strong>
+\</p>
 
-اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ
+\<p align="center">
+&#x20; Creator & Developer of Noor-e-Dua
+\</p>
 
-Allahumma Salli Ala Muhammad wa Aali Muhammad.
+\<p align="center">
+&#x20; \<a href="[https://github.com/reyyanking110](https://github.com/reyyanking110)">
+&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-REYYAN%20ABBAS-101A16?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-REYYAN%20ABBAS-101A16?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
 
-<p align="center">
-  <strong>NOOR-E-DUA</strong>
-  <br />
-  <sub>Knowledge • Remembrance • Spirituality</sub>
-  <br /><br />
-  Made with dedication by Reyyan Abbas.
-</p>
+---
+
+\<p align="center">
+&#x20; \<img src="assets/noor-e-dua-logo.png" width="75" alt="Noor-e-Dua"/>
+\</p>
+
+\<h2 align="center">NOOR-E-DUA\</h2>
+
+\<p align="center">
+&#x20; \<em>Knowledge. Remembrance. Devotion.\</em>
+\</p>
+
+\<p align="center">
+&#x20; Designed and developed with dedication by \<strong>Reyyan Abbas\</strong>.
+\</p>
+
+\<p align="center">
+&#x20; \<sub>© Noor-e-Dua — All rights reserved unless otherwise specified.\</sub>
+\</p>
